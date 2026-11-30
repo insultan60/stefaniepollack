@@ -25,18 +25,18 @@ import { EMAIL, EMAIL_HREF, PHONE_DISPLAY, PHONE_HREF } from "@/lib/contact";
 const WAYS = [
   {
     icon: Home,
-    title: "Live in my neighborhood?",
+    title: "Live in Footbridge Square?",
     lines: [
       "Look for a grocery bag at your door!",
-      "Fill it, then register for donation pickup on Sunday, November 15. Call or text Stefanie to get on the pickup list.",
+      "Fill it, then register for donation pickup on Sunday, November 15. Call or text Stefanie to get on the pickup list. Pickup is available for Footbridge Square neighbors only.",
     ],
   },
   {
     icon: Heart,
-    title: "Outside my neighborhood?",
+    title: "Outside Footbridge Square?",
     lines: [
       "Drop off your donations!",
-      "Sunday, November 15, 8 AM – 2 PM at 4321 Vantage Ave., Studio City. Every donation makes a difference.",
+      "Bring them to 4321 Vantage Ave., Studio City, on Sunday, November 15, between 8 AM and 2 PM. Drop-offs are accepted during these hours only. Every donation makes a difference.",
     ],
   },
 ];
@@ -73,19 +73,46 @@ export default function FoodDrive() {
                 neighbors across the Valley put food on the table this season.
               </p>
 
+              {/* Stefanie asked for this to stand out: pickup is for her own
+                  neighborhood only; everyone else drops off during the hours. */}
+              <div
+                role="note"
+                className="mt-8 max-w-xl rounded-2xl border-2 border-primary-600 bg-primary-50 p-5 md:p-6"
+              >
+                <p className="text-xs font-semibold tracking-[0.2em] uppercase text-primary-700">Please Note</p>
+                <p className="mt-2 font-heading text-xl md:text-2xl text-foreground-950 leading-snug">
+                  Pickup is available for the <span className="italic">Footbridge Square</span> neighborhood only.
+                </p>
+                <p className="mt-2 text-foreground-700 leading-relaxed">
+                  Not in Footbridge Square? Drop off your donations at {EVENT.street} on {EVENT.dateLabel},{" "}
+                  <strong className="text-foreground-950">{EVENT.timeLabel}</strong>. Drop-offs are accepted during
+                  these hours only.
+                </p>
+              </div>
+
               <dl className="mt-8 grid gap-4 max-w-xl">
                 <div className="flex gap-4 items-start">
                   <CalendarDays className="w-5 h-5 text-primary-600 mt-0.5 shrink-0" aria-hidden="true" />
                   <div>
                     <dt className="sr-only">Date</dt>
-                    <dd className="text-foreground-950 font-medium">Donation pickup: {EVENT.dateLabel}</dd>
+                    <dd className="text-foreground-950 font-medium">
+                      Donation pickup: {EVENT.dateLabel}
+                      <span className="block text-sm font-normal text-foreground-600">
+                        Footbridge Square neighborhood only
+                      </span>
+                    </dd>
                   </div>
                 </div>
                 <div className="flex gap-4 items-start">
                   <Clock className="w-5 h-5 text-primary-600 mt-0.5 shrink-0" aria-hidden="true" />
                   <div>
                     <dt className="sr-only">Drop-off hours</dt>
-                    <dd className="text-foreground-950 font-medium">Drop-off {EVENT.timeLabel}</dd>
+                    <dd className="text-foreground-950 font-medium">
+                      Drop-off {EVENT.timeLabel}
+                      <span className="block text-sm font-normal text-foreground-600">
+                        Open to everyone, during these hours only
+                      </span>
+                    </dd>
                   </div>
                 </div>
                 <div className="flex gap-4 items-start">
@@ -112,7 +139,7 @@ export default function FoodDrive() {
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-foreground-950 text-white text-sm font-medium tracking-wide hover:bg-foreground-800 transition-colors"
                 >
                   <Phone className="w-4 h-4" aria-hidden="true" />
-                  Schedule a Pickup: {PHONE_DISPLAY}
+                  Footbridge Square Pickup: {PHONE_DISPLAY}
                 </a>
                 <a
                   href={EVENT.googleCalendarUrl}
@@ -231,6 +258,7 @@ export default function FoodDrive() {
                 Drop Off in <span className="italic font-normal">Studio City</span>
               </h2>
               <p className="mt-6 text-foreground-950 font-medium">{EVENT.dateLabel}, {EVENT.timeLabel}</p>
+              <p className="text-sm text-foreground-600 mb-3">Drop-offs during these hours only. Open to everyone.</p>
               <p className="text-foreground-600">
                 {EVENT.street}
                 <br />
@@ -268,7 +296,8 @@ export default function FoodDrive() {
               Your Neighbor, <span className="italic font-normal">Community Connector</span>
             </h2>
             <p className="mt-4 text-white/70 leading-relaxed">
-              Stefanie Pollack, local REALTOR®. Reach out to schedule your donation pickup.
+              Stefanie Pollack, local REALTOR®. Footbridge Square neighbors, reach out to schedule your donation
+              pickup. Everyone else is welcome at the drop-off.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <a

@@ -11,9 +11,9 @@ export const FOOD_DRIVE = {
   path: "/events/studio-city-food-drive",
   name: "13th Annual Studio City Food Drive",
   summary:
-    "Donation pickup day for the 13th annual Studio City Food Drive, benefiting the North Hollywood Interfaith Food Pantry. Neighbors get a grocery bag at the door; everyone else can drop off donations.",
+    "Donation pickup day for the 13th annual Studio City Food Drive, benefiting the North Hollywood Interfaith Food Pantry. Pickup is for Footbridge Square neighbors only; everyone else can drop off donations 8 AM – 2 PM.",
   description:
-    "Stefanie Pollack's 13th annual Studio City Food Drive benefits the North Hollywood Interfaith Food Pantry. Neighbors in her area get a grocery bag at the door and register for pickup on Sunday, November 15; anyone can drop off donations at 4321 Vantage Ave., Studio City, 8 AM to 2 PM.",
+    "Stefanie Pollack's 13th annual Studio City Food Drive benefits the North Hollywood Interfaith Food Pantry. Neighbors in Footbridge Square get a grocery bag at the door and register for pickup on Sunday, November 15 (pickup is for Footbridge Square only); anyone can drop off donations at 4321 Vantage Ave., Studio City, 8 AM to 2 PM.",
   // Sunday, November 15, 2026 is Pacific Standard Time (UTC-8).
   start: "2026-11-15T08:00:00-08:00",
   end: "2026-11-15T14:00:00-08:00",
@@ -44,7 +44,7 @@ export const FOOD_DRIVE = {
   meta: {
     title: "13th Annual Studio City Food Drive | Nov 15 | Stefanie Pollack",
     description:
-      "Studio City food drive benefiting the North Hollywood Interfaith Food Pantry. Donation pickup Sun Nov 15, or drop off 8 AM–2 PM at 4321 Vantage Ave.",
+      "Studio City food drive benefiting the North Hollywood Interfaith Food Pantry. Footbridge Square pickup Sun Nov 15, or drop off 8 AM–2 PM at 4321 Vantage Ave.",
   },
 } as const;
 export const HOWL_O_WEEN = {
