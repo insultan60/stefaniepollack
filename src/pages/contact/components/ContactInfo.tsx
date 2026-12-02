@@ -5,7 +5,7 @@ import { EMAIL, EMAIL_HREF, PHONE_DISPLAY, PHONE_HREF, LOCATION } from "@/lib/co
 const details: { icon: LucideIcon; label: string; value: string; href: string }[] = [
   { icon: Phone, label: "Call or Text", value: PHONE_DISPLAY, href: PHONE_HREF },
   { icon: Mail, label: "Email", value: EMAIL, href: EMAIL_HREF },
-  { icon: MapPin, label: "Serving", value: LOCATION, href: "#" },
+  { icon: MapPin, label: "Serving", value: LOCATION, href: "https://www.google.com/maps/search/?api=1&query=Compass+12001+Ventura+Pl+Suite+100+Studio+City+CA+91604" },
 ];
 
 const socials: { icon: LucideIcon; label: string; url: string }[] = [

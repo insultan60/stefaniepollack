@@ -19,6 +19,7 @@ import PropertyDetail from "../pages/listings/slug/page";
 import Blog from "../pages/blog/page";
 import BlogArticle from "../pages/blog/slug/page";
 import Account from "../pages/account/page";
+import { PrivacyPolicy, TermsOfUse, Accessibility } from "../pages/legal/page";
 
 // Private analytics, in its own chunk so ordinary visitors never download it.
 const DashboardApp = lazy(() => import("../pages/dashboard/DashboardApp"));
@@ -35,6 +36,18 @@ const routes: RouteObject[] = [
   {
     path: "/buyers",
     element: <Buyers />,
+  },
+  {
+    path: "/privacy-policy",
+    element: <PrivacyPolicy />,
+  },
+  {
+    path: "/terms-of-use",
+    element: <TermsOfUse />,
+  },
+  {
+    path: "/accessibility",
+    element: <Accessibility />,
   },
   {
     path: "/sellers",

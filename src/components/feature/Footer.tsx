@@ -42,9 +42,9 @@ const footerLinks = {
     { Icon: Youtube as LucideIcon, label: "YouTube", url: "https://www.youtube.com/channel/UC8QpQcHqoM_Lh3eLQXURNJA" },
   ],
   legal: [
-    { label: "Privacy Policy", href: "#" },
-    { label: "Terms of Use", href: "#" },
-    { label: "Accessibility", href: "#" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms of Use", href: "/terms-of-use" },
+    { label: "Accessibility", href: "/accessibility" },
   ],
 };
 

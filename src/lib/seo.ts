@@ -56,6 +56,18 @@ const PAGES: Record<string, PageMeta> = {
     description:
       "Get in touch with Stefanie Pollack, Studio City real estate agent at Compass. Call, email or send a message to start your home search or sale.",
   },
+  "/privacy-policy": {
+    title: "Privacy Policy | Stefanie Pollack",
+    description: "How Stefanie Pollack collects, uses and protects the information you share through this website.",
+  },
+  "/terms-of-use": {
+    title: "Terms of Use | Stefanie Pollack",
+    description: "The terms that apply when you use Stefanie Pollack's website.",
+  },
+  "/accessibility": {
+    title: "Accessibility | Stefanie Pollack",
+    description: "Our commitment to making this website usable for everyone.",
+  },
   "/schedule": {
     title: "Schedule a Consultation | Stefanie Pollack",
     description:
