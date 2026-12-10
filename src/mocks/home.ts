@@ -333,6 +333,19 @@ export const stats = [
 
 export const articles = [
   {
+    id: 17,
+    title: "Studio City Restaurants: A Local's Guide",
+    excerpt: "Where to eat in Studio City, sorted by occasion: ALTO and Asanebo for a big night, Art's Deli and Carney's for classics, Tujunga Village for brunch and coffee, and the newest spots on Ventura Boulevard.",
+    image: "/images/stefanie/studio-city-restaurants.jpg",
+    href: "/blog/studio-city-restaurants",
+    category: "Local Guide",
+    date: "Dec 2026",
+    readTime: "7 min read",
+    metaTitle: "Studio City Restaurants: A Local's Guide to Where to Eat",
+    metaDescription:
+      "Find Studio City restaurants for sushi, brunch, date night and casual meals, with addresses on Ventura Boulevard and in Tujunga Village.",
+  },
+  {
     id: 16,
     title: "Living in Valley Village: A Local's Guide",
     excerpt: "Tree-lined streets, a central Valley location and prices below Studio City: Valley Village real estate costs, home types, schools, safety and the honest trade-offs, from a Studio City agent.",
