@@ -333,6 +333,19 @@ export const stats = [
 
 export const articles = [
   {
+    id: 18,
+    title: "Selling a House As-Is in California: A Seller's Guide",
+    excerpt: "What as-is really means, the disclosures you still owe (including three new 2026 forms), Los Angeles point-of-sale rules, how buyer financing affects the deal, and listing as-is vs. taking a cash offer.",
+    image: "/images/stefanie/selling-a-house-as-is-in-california.jpg",
+    href: "/blog/selling-a-house-as-is-in-california",
+    category: "Selling",
+    date: "Dec 2026",
+    readTime: "9 min read",
+    metaTitle: "Selling a House As-Is in California: Seller's Guide",
+    metaDescription:
+      "Selling a house as-is in California? See what you must still disclose, what LA requires at sale, and how to compare a cash offer with listing.",
+  },
+  {
     id: 17,
     title: "Studio City Restaurants: A Local's Guide",
     excerpt: "Where to eat in Studio City, sorted by occasion: ALTO and Asanebo for a big night, Art's Deli and Carney's for classics, Tujunga Village for brunch and coffee, and the newest spots on Ventura Boulevard.",
